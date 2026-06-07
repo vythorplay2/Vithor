@@ -1,0 +1,6 @@
+{
+  "name": "Elétrica Vine",
+  "description": "Aplicativo utilitário para gerar e compartilhar orçamentos de serviços elétricos no formato ideal para mensagens de WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
